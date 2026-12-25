@@ -1,13 +1,53 @@
 {
-  "date_utc": "2026-12-23",
+  "date_utc": "2026-12-24",
   "sidereon_version": "0.15.0",
   "status": "scored",
   "product": {
-    "name": "IGS0OPSULT_20263570600_02D_15M_ORB.SP3",
+    "name": "IGS0OPSULT_20263580600_02D_15M_ORB.SP3",
     "agency": "IGS",
     "parser_skipped_records": 0
   },
   "attempted_candidates": [
+    {
+      "date_utc": "2026-12-25",
+      "cadence": "rapid",
+      "source": "BKG IGS",
+      "name": "IGS0OPSRAP_20263590000_01D_15M_ORB.SP3",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSRAP_20263590000_01D_15M_ORB.SP3.gz",
+      "http_status": 404
+    },
+    {
+      "date_utc": "2026-12-25",
+      "cadence": "ultra_rapid",
+      "source": "BKG IGS",
+      "name": "IGS0OPSULT_20263591800_02D_15M_ORB.SP3",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263591800_02D_15M_ORB.SP3.gz",
+      "http_status": 404
+    },
+    {
+      "date_utc": "2026-12-25",
+      "cadence": "ultra_rapid",
+      "source": "BKG IGS",
+      "name": "IGS0OPSULT_20263591200_02D_15M_ORB.SP3",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263591200_02D_15M_ORB.SP3.gz",
+      "http_status": 404
+    },
+    {
+      "date_utc": "2026-12-25",
+      "cadence": "ultra_rapid",
+      "source": "BKG IGS",
+      "name": "IGS0OPSULT_20263590600_02D_15M_ORB.SP3",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263590600_02D_15M_ORB.SP3.gz",
+      "http_status": 404
+    },
+    {
+      "date_utc": "2026-12-25",
+      "cadence": "ultra_rapid",
+      "source": "BKG IGS",
+      "name": "IGS0OPSULT_20263590000_02D_15M_ORB.SP3",
+      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263590000_02D_15M_ORB.SP3.gz",
+      "http_status": 404
+    },
     {
       "date_utc": "2026-12-24",
       "cadence": "rapid",
@@ -38,46 +78,6 @@
       "source": "BKG IGS",
       "name": "IGS0OPSULT_20263580600_02D_15M_ORB.SP3",
       "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263580600_02D_15M_ORB.SP3.gz",
-      "http_status": 404
-    },
-    {
-      "date_utc": "2026-12-24",
-      "cadence": "ultra_rapid",
-      "source": "BKG IGS",
-      "name": "IGS0OPSULT_20263580000_02D_15M_ORB.SP3",
-      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263580000_02D_15M_ORB.SP3.gz",
-      "http_status": 404
-    },
-    {
-      "date_utc": "2026-12-23",
-      "cadence": "rapid",
-      "source": "BKG IGS",
-      "name": "IGS0OPSRAP_20263570000_01D_15M_ORB.SP3",
-      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSRAP_20263570000_01D_15M_ORB.SP3.gz",
-      "http_status": 404
-    },
-    {
-      "date_utc": "2026-12-23",
-      "cadence": "ultra_rapid",
-      "source": "BKG IGS",
-      "name": "IGS0OPSULT_20263571800_02D_15M_ORB.SP3",
-      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263571800_02D_15M_ORB.SP3.gz",
-      "http_status": 404
-    },
-    {
-      "date_utc": "2026-12-23",
-      "cadence": "ultra_rapid",
-      "source": "BKG IGS",
-      "name": "IGS0OPSULT_20263571200_02D_15M_ORB.SP3",
-      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263571200_02D_15M_ORB.SP3.gz",
-      "http_status": 404
-    },
-    {
-      "date_utc": "2026-12-23",
-      "cadence": "ultra_rapid",
-      "source": "BKG IGS",
-      "name": "IGS0OPSULT_20263570600_02D_15M_ORB.SP3",
-      "url": "https://igs.bkg.bund.de/root_ftp/IGS/products/2450/IGS0OPSULT_20263570600_02D_15M_ORB.SP3.gz",
       "http_status": null
     }
   ],
@@ -86,8 +86,8 @@
       "sat_count": 32,
       "fit_count": 32,
       "skipped": 0,
-      "median_rms_3d_m": 93.59444834473082,
-      "worst_rms_3d_m": 142.1718291313433
+      "median_rms_3d_m": 94.3094656748902,
+      "worst_rms_3d_m": 140.87497715807731
     }
   },
   "per_sat": {
@@ -95,30 +95,30 @@
       {
         "satellite": "G10",
         "constellation": "GPS",
-        "rms_3d_m": 46.23746521948469,
-        "radial_rms_m": 11.89360581924394,
-        "along_rms_m": 29.22176463703779,
-        "cross_rms_m": 33.801387575616936,
+        "rms_3d_m": 44.68469489196037,
+        "radial_rms_m": 11.319343379425662,
+        "along_rms_m": 28.00943462733493,
+        "cross_rms_m": 32.92515747727401,
         "n": 192,
         "low_sample_count": false
       },
       {
         "satellite": "G23",
         "constellation": "GPS",
-        "rms_3d_m": 50.0910323901633,
-        "radial_rms_m": 16.588466465930985,
-        "along_rms_m": 34.0901091963518,
-        "cross_rms_m": 32.7383377892324,
+        "rms_3d_m": 49.2274764022549,
+        "radial_rms_m": 16.37054239802231,
+        "along_rms_m": 33.639974587031325,
+        "cross_rms_m": 31.995341603317883,
         "n": 192,
         "low_sample_count": false
       },
       {
         "satellite": "G16",
         "constellation": "GPS",
-        "rms_3d_m": 51.96023245794142,
-        "radial_rms_m": 13.647108701978828,
-        "along_rms_m": 41.07668491973267,
-        "cross_rms_m": 28.74592383564476,
+        "rms_3d_m": 53.92125735560213,
+        "radial_rms_m": 13.864032571922612,
+        "along_rms_m": 42.11447632762767,
+        "cross_rms_m": 30.68650321075104,
         "n": 192,
         "low_sample_count": false
       }
@@ -127,30 +127,30 @@
       {
         "satellite": "G02",
         "constellation": "GPS",
-        "rms_3d_m": 142.1718291313433,
-        "radial_rms_m": 65.44793758512667,
-        "along_rms_m": 121.79187809269894,
-        "cross_rms_m": 33.10792797893575,
+        "rms_3d_m": 140.87497715807731,
+        "radial_rms_m": 64.94666121711705,
+        "along_rms_m": 120.28959782154827,
+        "cross_rms_m": 34.03091303459248,
         "n": 192,
         "low_sample_count": false
       },
       {
         "satellite": "G20",
         "constellation": "GPS",
-        "rms_3d_m": 136.10876428809652,
-        "radial_rms_m": 56.03755987770788,
-        "along_rms_m": 121.07015730616011,
-        "cross_rms_m": 26.970439537511623,
+        "rms_3d_m": 135.4369311670527,
+        "radial_rms_m": 55.7985731137824,
+        "along_rms_m": 120.23379029295549,
+        "cross_rms_m": 27.812177804056518,
         "n": 192,
         "low_sample_count": false
       },
       {
         "satellite": "G15",
         "constellation": "GPS",
-        "rms_3d_m": 135.9679001010717,
-        "radial_rms_m": 55.39278779540272,
-        "along_rms_m": 121.58406559851967,
-        "cross_rms_m": 25.22347935324076,
+        "rms_3d_m": 134.9189646523862,
+        "radial_rms_m": 54.98893673510876,
+        "along_rms_m": 120.41528519540161,
+        "cross_rms_m": 26.067277397613733,
         "n": 192,
         "low_sample_count": false
       }
